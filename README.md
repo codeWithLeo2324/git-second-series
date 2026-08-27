@@ -1,0 +1,2 @@
+Here is to another journy on my developement career
+Learning git for the first time
